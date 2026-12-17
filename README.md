@@ -16,5 +16,3 @@ The plugin integrates with NodeBB's existing interface and adapts several elemen
 - Adjusts the unread notification counters to match the active view.
 - In the unread topics view, the **Load New Topics** button appears only when genuinely new topics are available.
 - Updates the empty-state message accordingly, so users see *No unread posts* when viewing unread posts rather than the default *No unread topics*.
-
-The goal is to make unread content navigation more flexible while keeping the familiar NodeBB interface intact.
