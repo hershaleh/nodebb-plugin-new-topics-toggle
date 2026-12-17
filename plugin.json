@@ -1,0 +1,7 @@
+{
+  "id": "nodebb-plugin-new-topics-toggle",
+  "library": "./library.js",
+  "scripts": [
+    "static/lib/client.js"
+  ]
+}

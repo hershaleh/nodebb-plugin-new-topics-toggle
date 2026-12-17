@@ -1,0 +1,9 @@
+{
+  "name": "nodebb-plugin-new-topics-toggle",
+  "version": "1.3.2",
+  "description": "מוסיף לעמוד 'לא נקרא' כפתור מתחלף: נושאים חדשים / פוסטים חדשים (כולל כותרת, מספר וכפתור טעינה בהתאם)",
+  "main": "library.js",
+  "keywords": ["nodebb", "plugin", "unread", "new topics"],
+  "license": "MIT",
+  "nbbpm": { "compatibility": "^3.0.0 || ^4.0.0" }
+}
